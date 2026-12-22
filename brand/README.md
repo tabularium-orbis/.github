@@ -7,6 +7,7 @@
 | `tabularium-orbis-transparent-on-dark.*` | No background, for dark surfaces |
 | `tabularium-orbis-transparent-on-light.*` | No background, for light surfaces |
 | `social-preview.png` / `.svg` | Repository social preview (1280×640) |
+| `choros.png` / `choros-rs.png` | GitHub social previews for Go and Rust. Rebuild with `bash brand/source/previews.sh` from the repository root using ImageMagick and Liberation Sans. |
 | `favicon.svg` / `favicon-light.svg` | Compact dark and light tiles with PNGs at 16, 32 and 48 px |
 
 ![Tabularium Orbis — The world's record office](social-preview.png)
