@@ -89,7 +89,8 @@ def t_paths(fg, gold):
 
 
 def logo(p, background=True, compact=False):
-    bg = f'<rect width="512" height="512" rx="96" fill="{p["bg"]}"/>' if background else ""
+    corners = ' rx="96"' if compact else ""
+    bg = f'<rect width="512" height="512"{corners} fill="{p["bg"]}"/>' if background else ""
     mark = ring_segments(p["fg"]) + t_paths(p["fg"], p["gold"])
     if compact:
         mark = f'<g transform="translate(-32 -32) scale(1.125)">{mark}</g>'
