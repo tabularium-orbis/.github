@@ -3,3 +3,9 @@
 </p>
 
 <p align="center">Open reference data, such as countries and currencies, and libraries that put it to work.</p>
+
+<p align="center">
+  <a href="https://github.com/tabularium-orbis/choros">Choros for Go</a>
+  ·
+  <a href="https://github.com/tabularium-orbis/choros-rs">Choros for Rust (experimental)</a>
+</p>
