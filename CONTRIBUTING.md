@@ -21,4 +21,13 @@ cargo fmt --check
 cargo test
 ```
 
+For [Choros for Python](https://github.com/tabularium-orbis/choros-py), run the following from the repository root, with [Ruff](https://docs.astral.sh/ruff/) installed.
+
+```sh
+python3 generate.py --check
+ruff format --check .
+ruff check .
+PYTHONPATH=src python3 -m unittest discover -s tests
+```
+
 Use [Conventional Commits](https://www.conventionalcommits.org/) for commit subjects, for example `fix(data): preserve leading zeros in numeric codes`.
