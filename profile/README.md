@@ -18,7 +18,7 @@
   <a href="https://github.com/tabularium-orbis/choros-py"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-py-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-py-dark.png" width="32%" alt="Choros for Python, experimental"></picture></a>
 </p>
 
-[Choros for Go](https://github.com/tabularium-orbis/choros) is the full library. [Choros for Rust](https://github.com/tabularium-orbis/choros-rs) and [Choros for Python](https://github.com/tabularium-orbis/choros-py) are experimental: both cover countries (with coordinates), currencies and subdivisions from a pinned Choros data export. None of them has runtime dependencies.
+[Choros for Go](https://github.com/tabularium-orbis/choros) is the full library. [Choros for Rust](https://github.com/tabularium-orbis/choros-rs) and [Choros for Python](https://github.com/tabularium-orbis/choros-py) are experimental: both cover countries (with coordinates), currencies, subdivisions and holidays from a pinned Choros data export. None of them has runtime dependencies.
 
 ```sh
 go get github.com/tabularium-orbis/choros
