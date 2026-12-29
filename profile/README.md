@@ -13,11 +13,12 @@
 ## Choros
 
 <p align="center">
-  <a href="https://github.com/tabularium-orbis/choros"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-dark.png" width="49%" alt="Choros for Go"></picture></a>
-  <a href="https://github.com/tabularium-orbis/choros-rs"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-rs-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-rs-dark.png" width="49%" alt="Choros for Rust, experimental"></picture></a>
+  <a href="https://github.com/tabularium-orbis/choros"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-dark.png" width="32%" alt="Choros for Go"></picture></a>
+  <a href="https://github.com/tabularium-orbis/choros-rs"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-rs-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-rs-dark.png" width="32%" alt="Choros for Rust, experimental"></picture></a>
+  <a href="https://github.com/tabularium-orbis/choros-py"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-py-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-py-dark.png" width="32%" alt="Choros for Python, experimental"></picture></a>
 </p>
 
-[Choros for Go](https://github.com/tabularium-orbis/choros) is the full library. [Choros for Rust](https://github.com/tabularium-orbis/choros-rs) is experimental and covers countries and currencies. Neither has runtime dependencies.
+[Choros for Go](https://github.com/tabularium-orbis/choros) is the full library. [Choros for Rust](https://github.com/tabularium-orbis/choros-rs) and [Choros for Python](https://github.com/tabularium-orbis/choros-py) are experimental: both cover countries and currencies, and Python adds subdivisions. None of them has runtime dependencies.
 
 ```sh
 go get github.com/tabularium-orbis/choros
