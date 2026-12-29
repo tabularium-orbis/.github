@@ -15,6 +15,6 @@
 - **Phase 3 (done):** `choros 0.2.0` published on both [crates.io](https://crates.io/crates/choros) and [PyPI](https://pypi.org/project/choros/) via OIDC with offline `holidays` calendars across 47 countries and 113 subdivisions (all 2,996 conformance cases passing), Phase 2 `--suite holidays` benchmarks in `choros/docs/cross-language-performance.md`, and weekly + manual `update-data.yml` PR automation in both repos.
 
 **Remaining polish**
-- Export updated Rust and Python cards/social previews from `brand/tabularium-orbis-brand.fig` and re-upload the two GitHub social previews.
+- Upload the refreshed `brand/choros-rs.png` and `brand/choros-py.png` social previews in each repository's GitHub settings.
 
 **Next (Phase 4):** localized names, time zones, phone, address.
