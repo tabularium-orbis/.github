@@ -22,6 +22,8 @@
 
 ```sh
 go get github.com/tabularium-orbis/choros
+cargo add choros
+pip install choros
 ```
 
 ```go
