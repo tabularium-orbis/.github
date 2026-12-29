@@ -16,9 +16,10 @@ Open an issue in the affected repository. Include the library version, a small e
 For [Choros for Rust](https://github.com/tabularium-orbis/choros-rs), run the following from the repository root.
 
 ```sh
-python3 generate.py --check
-cargo fmt --check
-cargo test
+cargo run -p choros-gen -- --check
+cargo fmt --all --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace
 ```
 
 For [Choros for Python](https://github.com/tabularium-orbis/choros-py), run the following from the repository root, with [Ruff](https://docs.astral.sh/ruff/) installed.
