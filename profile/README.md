@@ -18,7 +18,7 @@
   <a href="https://github.com/tabularium-orbis/choros-py"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-py-light.png"><img src="https://raw.githubusercontent.com/tabularium-orbis/.github/main/brand/cards/choros-py-dark.png" width="32%" alt="Choros for Python"></picture></a>
 </p>
 
-[Choros for Go](https://github.com/tabularium-orbis/choros), [Choros for Rust](https://github.com/tabularium-orbis/choros-rs), and [Choros for Python](https://github.com/tabularium-orbis/choros-py) provide full 15-package catalog parity from the same pinned Choros data export, verified against 4,823 cross-language conformance vectors. None of them has runtime dependencies.
+[Choros for Go](https://github.com/tabularium-orbis/choros), [Choros for Rust](https://github.com/tabularium-orbis/choros-rs), and [Choros for Python](https://github.com/tabularium-orbis/choros-py) provide full 15-package catalog parity from the same pinned Choros data export, verified against the same cross-language conformance vectors. None of them has runtime dependencies.
 
 ```sh
 go get github.com/tabularium-orbis/choros
